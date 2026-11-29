@@ -1,0 +1,87 @@
+# Security Event Analysis Report
+
+**BT Security LLC — AI Log Analyzer**
+
+## Investigation Summary
+
+| Field | Result |
+|---|---|
+| Investigation ID | DEMO-0001 |
+| Investigation type | Authentication anomaly |
+| Operating systems | Windows and Linux |
+| Events analyzed | 12,450 |
+| Suspicious events | 187 |
+| Risk score | 92/100 |
+| Risk level | Critical |
+| Report type | Synthetic demonstration |
+
+## Windows Security Events
+
+| Event ID | Description | Count |
+|---|---|---|
+| 4625 | Failed logon | 142 |
+| 4624 | Successful logon | 3 |
+| 4672 | Special privileges assigned | 2 |
+| 4720 | User account created | 1 |
+
+## Linux Security Events
+
+| Event | Count |
+|---|---|
+| Failed SSH authentication | 32 |
+| Successful SSH authentication | 4 |
+| Sudo activity | 3 |
+
+## Indicators of Compromise
+
+| Type | Indicator |
+|---|---|
+| Source IP | 192.0.2.45 |
+| Source IP | 198.51.100.27 |
+| Target hostname | DEMO-SERVER-01 |
+| Target account | demo-admin |
+
+## Anomaly Detection
+
+- Abnormal authentication frequency
+- Repeated failed authentication attempts
+- Successful authentication following multiple failures
+- Unusual administrative activity
+- Potential unauthorized account creation
+
+## MITRE ATT&CK Mapping
+
+| Technique | Description |
+|---|---|
+| T1110 | Brute Force |
+| T1078 | Valid Accounts |
+| T1136 | Create Account |
+
+These mappings represent investigative hypotheses and require independent validation.
+
+## AI Security Assessment
+
+The simulated security events indicate a potential brute-force authentication attempt followed by successful authentication and administrative activity.
+
+Further investigation is required to determine whether unauthorized access or account compromise occurred.
+
+## Recommended Actions
+
+- Investigate successful authentication events.
+- Review affected user accounts.
+- Verify newly created accounts.
+- Review administrative privilege assignments.
+- Evaluate source IP blocking where appropriate.
+- Preserve original log files.
+- Review firewall and authentication policies.
+- Enable multi-factor authentication where supported.
+
+## Disclaimer
+
+All data, risk scores, event correlations and AI assessments in this report are synthetic.
+
+No actual software execution or security investigation was performed.
+
+Copyright © 2026 BT Security LLC.
+
+All rights reserved.
